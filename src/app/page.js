@@ -8,8 +8,11 @@ export default async function Home() {
   return (
     <div className={styles.page}>
       <main className={styles.main}>
+        <h1 className={styles.post}><a href="https://github.com/MostafaRaihan" target="blank">Mostafa Raihan</a></h1>
+        <br/>
+        <br/>
         <h2>All Posts List</h2>
-        <p>-----------------------------------------------------------------------------------</p>
+        <br/>
         <ol>
           {posts.map(post => (
             <li key={post.id}>
